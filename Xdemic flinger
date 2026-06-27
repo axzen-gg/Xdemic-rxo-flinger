@@ -1,0 +1,1090 @@
+local Players, Not_Visible, TweenInfo_New, r425, BackgroundTransparency, r439, r451, r469, BackgroundTransparency_2, r483, r495, Not_Visible_2, r514, TextButton, UICorner_12, UIStroke_12, Thumbnail_2, UICorner_13, UIStroke_13, InfoContainer, UIListLayout_4, DisplayName, Username_2, SelectionIndicator, MouseEnter, r933, MouseLeave, r947, MouseButton1Click_4, BackgroundTransparency_3, r961, r973, SelectionIndicator_2, r1007, BackgroundTransparency_4, r624, r636, BackgroundTransparency_5, r651, r663, Input_2_Is_Nil, Input_5_Is_Nil_2, Input_8_Is_Nil_3, TextButton_2, UICorner_19, UIStroke_19, Thumbnail_3, UICorner_20, UIStroke_20, InfoContainer_2, UIListLayout_5, DisplayName_2, Username_3, SelectionIndicator_3, Pcall_Result, MouseEnter_2, r1022, MouseLeave_2, r1035, MouseButton1Click_11, BackgroundTransparency_6, r1048, r1060, SelectionIndicator_4, r1094, TextButton_3, UICorner_21, UIStroke_21, Thumbnail_4, UICorner_22, UIStroke_22, InfoContainer_3, UIListLayout_6, DisplayName_3, Username_4, SelectionIndicator_5, Pcall_Result_2, MouseEnter_3, r1108, MouseLeave_3, r1121, MouseButton1Click_12, BackgroundTransparency_7, r1134, r1146, SelectionIndicator_6, r1180;
+local fenv = getfenv();
+if not pcall(function(p1, p2, p3, p4, a, b, c)
+
+end) then
+else 
+    Players = game:GetService("Players");
+    game:GetService("ReplicatedStorage");
+end;
+game:GetService("Workspace");
+game:GetService("RunService");
+local TweenService = game:GetService("TweenService");
+local LocalPlayer = Players.LocalPlayer;
+local FromRGB = Color3.fromRGB;
+local R16_Result = FromRGB(20, 20, 20);
+local R16_Result_2 = FromRGB(30, 30, 30);
+FromRGB(40, 40, 40);
+local R16_Result_3 = FromRGB(255, 50, 50);
+FromRGB(150, 30, 30);
+local R16_Result_4 = FromRGB(0, 0, 0);
+local R16_Result_5 = FromRGB(255, 255, 255);
+FromRGB(10, 10, 10);
+local R16_Result_6 = FromRGB(50, 50, 50);
+local CompactFlinger = Instance.new"ScreenGui";
+CompactFlinger.Name = "XdemicFlinger";  -- changed
+CompactFlinger.Parent = LocalPlayer:WaitForChild("PlayerGui");
+CompactFlinger.ZIndexBehavior = Enum.ZIndexBehavior.Sibling;
+CompactFlinger.ResetOnSpawn = false;
+local MainFrame = Instance.new"Frame";
+MainFrame.Name = "MainFrame";
+MainFrame.Parent = CompactFlinger;
+local Vector2_New = Vector2.new;
+MainFrame.AnchorPoint = Vector2_New(0.5, 0.5);
+MainFrame.BackgroundColor3 = R16_Result;
+MainFrame.BackgroundTransparency = 0.3;
+local UDim2_New = UDim2.new;
+MainFrame.Position = UDim2_New(0.5, 0, 0.5, 0);
+MainFrame.Size = UDim2_New(0, 280, 0, 190);
+MainFrame.Visible = false;
+local UIStroke = Instance.new"UIStroke";
+UIStroke.Parent = MainFrame;
+UIStroke.Color = R16_Result_4;
+UIStroke.Thickness = 2;
+UIStroke.Transparency = 0.3;
+local UICorner = Instance.new"UICorner";
+local UDim_New = UDim.new;
+UICorner.CornerRadius = UDim_New(0, 4);
+UICorner.Parent = MainFrame;
+local BottomAccent = Instance.new"Frame";
+BottomAccent.Name = "BottomAccent";
+BottomAccent.Parent = MainFrame;
+BottomAccent.BackgroundColor3 = R16_Result_3;
+BottomAccent.BackgroundTransparency = 0.6;
+BottomAccent.BorderSizePixel = 0;
+BottomAccent.Size = UDim2_New(1, 0, 0, 2);
+BottomAccent.Position = UDim2_New(0, 0, 1, -2);
+local Header = Instance.new"Frame";
+Header.Name = "Header";
+Header.Parent = MainFrame;
+Header.BackgroundColor3 = R16_Result_2;
+Header.BackgroundTransparency = 0.4;
+Header.Size = UDim2_New(1, 0, 0, 28);
+Header.BorderSizePixel = 0;
+local UIStroke_2 = Instance.new"UIStroke";
+UIStroke_2.Parent = Header;
+UIStroke_2.Color = R16_Result_4;
+UIStroke_2.Thickness = 1;
+local UICorner_2 = Instance.new"UICorner";
+UICorner_2.CornerRadius = UDim_New(0, 4);
+UICorner_2.Parent = Header;
+local Title = Instance.new"TextLabel";
+Title.Name = "Title";
+Title.Parent = Header;
+Title.BackgroundTransparency = 1;
+Title.Size = UDim2_New(0.7, 0, 1, 0);
+Title.Position = UDim2_New(0, 6, 0, 0);
+Title.Text = "Xdemic flinger";  -- changed
+Title.TextColor3 = R16_Result_5;
+Title.TextSize = 25;
+Title.Font = Enum.Font.GothamBold;
+Title.TextXAlignment = Enum.TextXAlignment.Left;
+Title.TextYAlignment = Enum.TextYAlignment.Center;
+local CloseButton = Instance.new"TextButton";
+CloseButton.Name = "CloseButton";
+CloseButton.Parent = Header;
+CloseButton.BackgroundColor3 = Color3.new(1, 1, 1);
+CloseButton.BackgroundTransparency = 1;
+CloseButton.BorderSizePixel = 0;
+CloseButton.Size = UDim2_New(0, 24, 0, 24);
+CloseButton.Position = UDim2_New(1, -26, 0.5, -1);
+CloseButton.AnchorPoint = Vector2_New(0, 0.5);
+CloseButton.Text = "×";
+CloseButton.TextColor3 = R16_Result_3;
+CloseButton.TextSize = 30;
+CloseButton.Font = Enum.Font.GothamBold;
+CloseButton.AutoButtonColor = false;
+local MouseButton1Click = CloseButton.MouseButton1Click;
+MouseButton1Click:Connect(function(p1_2, p2_2, p3_2, p4_2, a_2, b_2, c_2)
+    CompactFlinger:Destroy();
+end);
+local Content = Instance.new"Frame";
+Content.Name = "Content";
+Content.Parent = MainFrame;
+Content.BackgroundTransparency = 1;
+Content.Size = UDim2_New(1, -12, 1, -40);
+Content.Position = UDim2_New(0, 6, 0, 34);
+local SelectedFrame = Instance.new"Frame";
+SelectedFrame.Name = "SelectedFrame";
+SelectedFrame.Parent = Content;
+SelectedFrame.BackgroundColor3 = R16_Result_2;
+SelectedFrame.BackgroundTransparency = 0.4;
+SelectedFrame.Size = UDim2_New(1, 0, 0, 50);
+SelectedFrame.Position = UDim2_New(0, 0, 0, 0);
+local UICorner_3 = Instance.new"UICorner";
+UICorner_3.CornerRadius = UDim_New(0, 3);
+UICorner_3.Parent = SelectedFrame;
+local UIStroke_3 = Instance.new"UIStroke";
+UIStroke_3.Parent = SelectedFrame;
+UIStroke_3.Color = R16_Result_4;
+UIStroke_3.Thickness = 1;
+local Thumbnail = Instance.new"ImageLabel";
+Thumbnail.Name = "Thumbnail";
+Thumbnail.Parent = SelectedFrame;
+Thumbnail.BackgroundColor3 = R16_Result_6;
+Thumbnail.Size = UDim2_New(0, 40, 0, 40);
+Thumbnail.Position = UDim2_New(0, 6, 0.5, -1);
+Thumbnail.AnchorPoint = Vector2_New(0, 0.5);
+Thumbnail.Image = "rbxassetid://0";
+local UICorner_4 = Instance.new"UICorner";
+UICorner_4.CornerRadius = UDim_New(1, 0);
+UICorner_4.Parent = Thumbnail;
+local UIStroke_4 = Instance.new"UIStroke";
+UIStroke_4.Parent = Thumbnail;
+UIStroke_4.Color = R16_Result_4;
+UIStroke_4.Thickness = 1;
+local PlayerInfoContainer = Instance.new"Frame";
+PlayerInfoContainer.Name = "PlayerInfoContainer";
+PlayerInfoContainer.Parent = SelectedFrame;
+PlayerInfoContainer.BackgroundTransparency = 1;
+PlayerInfoContainer.Size = UDim2_New(0, 200, 0, 40);
+PlayerInfoContainer.Position = UDim2_New(0, 52, 0.5, -2);
+PlayerInfoContainer.AnchorPoint = Vector2_New(0, 0.5);
+local UIListLayout = Instance.new"UIListLayout";
+UIListLayout.Parent = PlayerInfoContainer;
+UIListLayout.HorizontalAlignment = Enum.HorizontalAlignment.Left;
+UIListLayout.VerticalAlignment = Enum.VerticalAlignment.Center;
+UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder;
+UIListLayout.Padding = UDim_New(0, 2);
+local PlayerName = Instance.new"TextLabel";
+PlayerName.Name = "PlayerName";
+PlayerName.Parent = PlayerInfoContainer;
+PlayerName.BackgroundTransparency = 1;
+PlayerName.Size = UDim2_New(1, 0, 0, 0);
+PlayerName.AutomaticSize = Enum.AutomaticSize.Y;
+PlayerName.Text = "NO PLAYER";
+PlayerName.TextColor3 = R16_Result_5;
+PlayerName.TextSize = 12;
+PlayerName.Font = Enum.Font.GothamBold;
+PlayerName.TextXAlignment = Enum.TextXAlignment.Left;
+PlayerName.TextTruncate = Enum.TextTruncate.AtEnd;
+PlayerName.LayoutOrder = 1;
+local Username = Instance.new"TextLabel";
+Username.Name = "Username";
+Username.Parent = PlayerInfoContainer;
+Username.BackgroundTransparency = 1;
+Username.Size = UDim2_New(1, 0, 0, 0);
+Username.AutomaticSize = Enum.AutomaticSize.Y;
+Username.Text = "Click to select player";
+Username.TextColor3 = FromRGB(180, 180, 180);
+Username.TextTransparency = 0.4;
+Username.TextSize = 10;
+Username.Font = Enum.Font.GothamMedium;
+Username.TextXAlignment = Enum.TextXAlignment.Left;
+Username.TextTruncate = Enum.TextTruncate.AtEnd;
+Username.LayoutOrder = 2;
+local ButtonsContainer = Instance.new"Frame";
+ButtonsContainer.Name = "ButtonsContainer";
+ButtonsContainer.Parent = Content;
+ButtonsContainer.BackgroundTransparency = 1;
+ButtonsContainer.Size = UDim2_New(1, 0, 0, 72);
+ButtonsContainer.Position = UDim2_New(0, 0, 0, 56);
+local PlayersButton = Instance.new"TextButton";
+PlayersButton.Name = "PlayersButton";
+PlayersButton.Parent = ButtonsContainer;
+PlayersButton.BackgroundColor3 = R16_Result_2;
+PlayersButton.BackgroundTransparency = 0.4;
+PlayersButton.BorderSizePixel = 0;
+PlayersButton.Size = UDim2_New(1, 0, 0, 30);
+PlayersButton.Position = UDim2_New(0, 0, 0, 0);
+PlayersButton.Text = "PLAYERS";
+PlayersButton.TextColor3 = R16_Result_5;
+PlayersButton.TextSize = 12;
+PlayersButton.Font = Enum.Font.GothamBold;
+PlayersButton.AutoButtonColor = false;
+local UICorner_5 = Instance.new"UICorner";
+UICorner_5.CornerRadius = UDim_New(0, 3);
+UICorner_5.Parent = PlayersButton;
+local UIStroke_5 = Instance.new"UIStroke";
+UIStroke_5.Parent = PlayersButton;
+UIStroke_5.Color = R16_Result_4;
+UIStroke_5.Thickness = 1;
+local FlingsButton = Instance.new"TextButton";
+FlingsButton.Name = "FlingsButton";
+FlingsButton.Parent = ButtonsContainer;
+FlingsButton.BackgroundColor3 = R16_Result_2;
+FlingsButton.BackgroundTransparency = 0.4;
+FlingsButton.BorderSizePixel = 0;
+FlingsButton.Size = UDim2_New(1, 0, 0, 30);
+FlingsButton.Position = UDim2_New(0, 0, 0, 34);
+FlingsButton.Text = "FLINGS";
+FlingsButton.TextColor3 = R16_Result_5;
+FlingsButton.TextSize = 12;
+FlingsButton.Font = Enum.Font.GothamBold;
+FlingsButton.AutoButtonColor = false;
+local UICorner_6 = Instance.new"UICorner";
+UICorner_6.CornerRadius = UDim_New(0, 3);
+UICorner_6.Parent = FlingsButton;
+local UIStroke_6 = Instance.new"UIStroke";
+UIStroke_6.Parent = FlingsButton;
+UIStroke_6.Color = R16_Result_4;
+UIStroke_6.Thickness = 1;
+local ToggleButton = Instance.new"TextButton";
+ToggleButton.Name = "ToggleButton";
+ToggleButton.Parent = CompactFlinger;
+ToggleButton.BackgroundColor3 = R16_Result;
+ToggleButton.BackgroundTransparency = 1;
+ToggleButton.BorderSizePixel = 0;
+ToggleButton.Size = UDim2_New(0, 36, 0, 36);
+ToggleButton.Position = UDim2_New(0, 10, 0.5, -18);
+ToggleButton.AnchorPoint = Vector2_New(0, 0.5);
+ToggleButton.Text = "🗿";  -- changed
+ToggleButton.TextColor3 = R16_Result_3;
+ToggleButton.TextSize = 40;
+ToggleButton.Font = Enum.Font.LuckiestGuy;
+ToggleButton.AutoButtonColor = false;
+ToggleButton.Active = true;
+ToggleButton.Draggable = true;
+local UICorner_7 = Instance.new"UICorner";
+UICorner_7.CornerRadius = UDim_New(0, 4);
+UICorner_7.Parent = ToggleButton;
+local UIStroke_7 = Instance.new"UIStroke";
+UIStroke_7.Parent = ToggleButton;
+UIStroke_7.Color = R16_Result_4;
+UIStroke_7.Thickness = 2;
+UIStroke_7.Transparency = 0.3;
+local PlayersWindow = Instance.new"Frame";
+PlayersWindow.Name = "PlayersWindow";
+PlayersWindow.Parent = CompactFlinger;
+PlayersWindow.BackgroundColor3 = R16_Result;
+PlayersWindow.BackgroundTransparency = 0.3;
+PlayersWindow.Position = UDim2_New(0.5, 150, 0.5, -120);
+PlayersWindow.Size = UDim2_New(0, 240, 0, 240);
+PlayersWindow.Visible = false;
+PlayersWindow.AnchorPoint = Vector2_New(0, 0.5);
+local UIStroke_8 = Instance.new"UIStroke";
+UIStroke_8.Parent = PlayersWindow;
+UIStroke_8.Color = R16_Result_4;
+UIStroke_8.Thickness = 2;
+UIStroke_8.Transparency = 0.3;
+local UICorner_8 = Instance.new"UICorner";
+UICorner_8.CornerRadius = UDim_New(0, 4);
+UICorner_8.Parent = PlayersWindow;
+local Header_2 = Instance.new"Frame";
+Header_2.Name = "Header";
+Header_2.Parent = PlayersWindow;
+Header_2.BackgroundColor3 = R16_Result_2;
+Header_2.BackgroundTransparency = 0.4;
+Header_2.Size = UDim2_New(1, 0, 0, 28);
+Header_2.BorderSizePixel = 0;
+local UIStroke_9 = Instance.new"UIStroke";
+UIStroke_9.Parent = Header_2;
+UIStroke_9.Color = R16_Result_4;
+UIStroke_9.Thickness = 1;
+local UICorner_9 = Instance.new"UICorner";
+UICorner_9.CornerRadius = UDim_New(0, 4);
+UICorner_9.Parent = Header_2;
+local Title_2 = Instance.new"TextLabel";
+Title_2.Name = "Title";
+Title_2.Parent = Header_2;
+Title_2.BackgroundTransparency = 1;
+Title_2.Size = UDim2_New(1, -12, 1, 0);
+Title_2.Position = UDim2_New(0, 6, 0, 0);
+Title_2.Text = "SELECT PLAYER";
+Title_2.TextColor3 = R16_Result_5;
+Title_2.TextSize = 14;
+Title_2.Font = Enum.Font.GothamBold;
+Title_2.TextXAlignment = Enum.TextXAlignment.Left;
+Title_2.TextYAlignment = Enum.TextYAlignment.Center;
+local PlayersList = Instance.new"ScrollingFrame";
+PlayersList.Name = "PlayersList";
+PlayersList.Parent = PlayersWindow;
+PlayersList.BackgroundTransparency = 1;
+PlayersList.Size = UDim2_New(1, -8, 1, -36);
+PlayersList.Position = UDim2_New(0, 4, 0, 32);
+PlayersList.ScrollBarThickness = 3;
+PlayersList.ScrollBarImageColor3 = R16_Result_3;
+PlayersList.ScrollBarImageTransparency = 0.6;
+PlayersList.CanvasSize = UDim2_New(0, 0, 0, 0);
+PlayersList.AutomaticCanvasSize = Enum.AutomaticSize.Y;
+local UIListLayout_2 = Instance.new"UIListLayout";
+UIListLayout_2.Parent = PlayersList;
+UIListLayout_2.SortOrder = Enum.SortOrder.LayoutOrder;
+UIListLayout_2.Padding = UDim_New(0, 4);
+local FlingsWindow = Instance.new"Frame";
+FlingsWindow.Name = "FlingsWindow";
+FlingsWindow.Parent = CompactFlinger;
+FlingsWindow.BackgroundColor3 = R16_Result;
+FlingsWindow.BackgroundTransparency = 0.3;
+FlingsWindow.Position = UDim2_New(0.5, 150, 0.5, -100);
+FlingsWindow.Size = UDim2_New(0, 240, 0, 200);
+FlingsWindow.Visible = false;
+FlingsWindow.AnchorPoint = Vector2_New(0, 0.5);
+local UIStroke_10 = Instance.new"UIStroke";
+UIStroke_10.Parent = FlingsWindow;
+UIStroke_10.Color = R16_Result_4;
+UIStroke_10.Thickness = 2;
+UIStroke_10.Transparency = 0.3;
+local UICorner_10 = Instance.new"UICorner";
+UICorner_10.CornerRadius = UDim_New(0, 4);
+UICorner_10.Parent = FlingsWindow;
+local Header_3 = Instance.new"Frame";
+Header_3.Name = "Header";
+Header_3.Parent = FlingsWindow;
+Header_3.BackgroundColor3 = R16_Result_2;
+Header_3.BackgroundTransparency = 0.4;
+Header_3.Size = UDim2_New(1, 0, 0, 28);
+Header_3.BorderSizePixel = 0;
+local UIStroke_11 = Instance.new"UIStroke";
+UIStroke_11.Parent = Header_3;
+UIStroke_11.Color = R16_Result_4;
+UIStroke_11.Thickness = 1;
+local UICorner_11 = Instance.new"UICorner";
+UICorner_11.CornerRadius = UDim_New(0, 4);
+UICorner_11.Parent = Header_3;
+local Title_3 = Instance.new"TextLabel";
+Title_3.Name = "Title";
+Title_3.Parent = Header_3;
+Title_3.BackgroundTransparency = 1;
+Title_3.Size = UDim2_New(1, -12, 1, 0);
+Title_3.Position = UDim2_New(0, 6, 0, 0);
+Title_3.Text = "SELECT FLING";
+Title_3.TextColor3 = R16_Result_5;
+Title_3.TextSize = 14;
+Title_3.Font = Enum.Font.GothamBold;
+Title_3.TextXAlignment = Enum.TextXAlignment.Left;
+Title_3.TextYAlignment = Enum.TextYAlignment.Center;
+local FlingsList = Instance.new"ScrollingFrame";
+FlingsList.Name = "FlingsList";
+FlingsList.Parent = FlingsWindow;
+FlingsList.BackgroundTransparency = 1;
+FlingsList.Size = UDim2_New(1, -8, 1, -36);
+FlingsList.Position = UDim2_New(0, 4, 0, 32);
+FlingsList.ScrollBarThickness = 3;
+FlingsList.ScrollBarImageColor3 = R16_Result_3;
+FlingsList.ScrollBarImageTransparency = 0.6;
+FlingsList.CanvasSize = UDim2_New(0, 0, 0, 0);
+local UIListLayout_3 = Instance.new"UIListLayout";
+UIListLayout_3.Parent = FlingsList;
+UIListLayout_3.SortOrder = Enum.SortOrder.LayoutOrder;
+UIListLayout_3.Padding = UDim_New(0, 4);
+ToggleButton.MouseButton1Click:Connect(function(p1_3, p2_3, p3_3, a_3, b_3, c_3)
+    Not_Visible = not MainFrame.Visible;
+    if not Not_Visible then
+    else 
+        MainFrame.Size = UDim2_New(0, 0, 0, 0);
+    end;
+    TweenInfo_New = TweenInfo.new;
+    TweenService:Create(MainFrame, TweenInfo_New(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+        ["Size"] = UDim2_New(0, 280, 0, 160)
+    }):Play();
+    BackgroundTransparency = ToggleButton.BackgroundTransparency;
+    TweenService:Create(ToggleButton, TweenInfo_New(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+        ["BackgroundTransparency"] = BackgroundTransparency - 0.1
+    }):Play();
+    task.wait(0.1);
+    TweenService:Create(ToggleButton, TweenInfo_New(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+        ["BackgroundTransparency"] = BackgroundTransparency
+    }):Play();
+end);
+MouseButton1Click:Connect(function(p1_4, p2_4, p3_4, a_4, b_4, c_4)
+    if Not_Visible then 
+        PlayersWindow.Visible = false;
+    end;
+    FlingsWindow.Visible = false;
+    TweenService:Create(MainFrame, TweenInfo_New(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+        ["Size"] = UDim2_New(0, 0, 0, 0)
+    }):Play();
+    task.wait(0.2);
+    BackgroundTransparency_2 = CloseButton.BackgroundTransparency;
+    TweenService:Create(CloseButton, TweenInfo_New(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+        ["BackgroundTransparency"] = BackgroundTransparency_2 - 0.1
+    }):Play();
+    task.wait(0.1);
+    TweenService:Create(CloseButton, TweenInfo_New(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+        ["BackgroundTransparency"] = BackgroundTransparency_2
+    }):Play();
+end);
+PlayersButton.MouseButton1Click:Connect(function(p1_5, p2_5, a_5, b_5, c_5)
+    Not_Visible_2 = not PlayersWindow.Visible;
+    if Not_Visible_2 then 
+        PlayersWindow.Size = UDim2_New(0, 0, 0, 0);
+    end;
+    TweenService:Create(PlayersWindow, TweenInfo_New(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+        ["Size"] = UDim2_New(0, 240, 0, 240)
+    }):Play();
+    for for_key_1, for_val_1 in ipairs(PlayersList:GetChildren()) do
+        if not for_key_1 then
+        else 
+
+        end;
+        if for_val_1:IsA("TextButton") then 
+            for_val_1:Destroy();
+        end;
+    end;
+    for for_key_2, for_val_2 in ipairs(Players:GetPlayers()) do
+        if for_key_2 then 
+
+        end;
+        if (for_val_2 ~= LocalPlayer) then 
+            TextButton = Instance.new"TextButton";
+        end;
+        TextButton.Name = "Player_" .. for_val_2.Name;
+        TextButton.BackgroundColor3 = R16_Result_2;
+        TextButton.BackgroundTransparency = 0.4;
+        TextButton.BorderSizePixel = 0;
+        TextButton.Size = UDim2_New(1, 0, 0, 44);
+        TextButton.Text = "";
+        TextButton.AutoButtonColor = false;
+        UICorner_12 = Instance.new"UICorner";
+        UICorner_12.CornerRadius = UDim_New(0, 3);
+        UICorner_12.Parent = TextButton;
+        UIStroke_12 = Instance.new"UIStroke";
+        UIStroke_12.Parent = TextButton;
+        UIStroke_12.Color = R16_Result_4;
+        UIStroke_12.Thickness = 1;
+        Thumbnail_2 = Instance.new"ImageLabel";
+        Thumbnail_2.Name = "Thumbnail";
+        Thumbnail_2.Parent = TextButton;
+        Thumbnail_2.BackgroundColor3 = R16_Result_6;
+        Thumbnail_2.Size = UDim2_New(0, 36, 0, 36);
+        Thumbnail_2.Position = UDim2_New(0, 8, 0.5, -1);
+        Thumbnail_2.AnchorPoint = Vector2_New(0, 0.5);
+        Thumbnail_2.Image = "rbxassetid://0";
+        UICorner_13 = Instance.new"UICorner";
+        UICorner_13.CornerRadius = UDim_New(1, 0);
+        UICorner_13.Parent = Thumbnail_2;
+        UIStroke_13 = Instance.new"UIStroke";
+        UIStroke_13.Parent = Thumbnail_2;
+        UIStroke_13.Color = R16_Result_4;
+        UIStroke_13.Thickness = 1;
+        InfoContainer = Instance.new"Frame";
+        InfoContainer.Name = "InfoContainer";
+        InfoContainer.Parent = TextButton;
+        InfoContainer.BackgroundTransparency = 1;
+        InfoContainer.Size = UDim2_New(0, 170, 0, 36);
+        InfoContainer.Position = UDim2_New(0, 50, 0.5, -2);
+        InfoContainer.AnchorPoint = Vector2_New(0, 0.5);
+        UIListLayout_4 = Instance.new"UIListLayout";
+        UIListLayout_4.Parent = InfoContainer;
+        UIListLayout_4.HorizontalAlignment = Enum.HorizontalAlignment.Left;
+        UIListLayout_4.VerticalAlignment = Enum.VerticalAlignment.Center;
+        UIListLayout_4.SortOrder = Enum.SortOrder.LayoutOrder;
+        UIListLayout_4.Padding = UDim_New(0, 2);
+        DisplayName = Instance.new"TextLabel";
+        DisplayName.Name = "DisplayName";
+        DisplayName.Parent = InfoContainer;
+        DisplayName.BackgroundTransparency = 1;
+        DisplayName.Size = UDim2_New(1, 0, 0, 0);
+        DisplayName.AutomaticSize = Enum.AutomaticSize.Y;
+        DisplayName.Text = for_val_2.DisplayName;
+        DisplayName.TextColor3 = R16_Result_5;
+        DisplayName.TextSize = 12;
+        DisplayName.Font = Enum.Font.GothamBold;
+        DisplayName.TextXAlignment = Enum.TextXAlignment.Left;
+        DisplayName.LayoutOrder = 1;
+        Username_2 = Instance.new"TextLabel";
+        Username_2.Name = "Username";
+        Username_2.Parent = InfoContainer;
+        Username_2.BackgroundTransparency = 1;
+        Username_2.Size = UDim2_New(1, 0, 0, 0);
+        Username_2.AutomaticSize = Enum.AutomaticSize.Y;
+        Username_2.Text = "@" .. for_val_2.Name;
+        Username_2.TextColor3 = FromRGB(180, 180, 180);
+        Username_2.TextSize = 10;
+        Username_2.Font = Enum.Font.GothamMedium;
+        Username_2.TextXAlignment = Enum.TextXAlignment.Left;
+        Username_2.LayoutOrder = 2;
+        SelectionIndicator = Instance.new"Frame";
+        SelectionIndicator.Name = "SelectionIndicator";
+        SelectionIndicator.Parent = TextButton;
+        SelectionIndicator.BackgroundColor3 = R16_Result_3;
+        SelectionIndicator.BackgroundTransparency = 0.8;
+        SelectionIndicator.BorderSizePixel = 0;
+        SelectionIndicator.Size = UDim2_New(0, 3, 1, 0);
+        SelectionIndicator.Position = UDim2_New(0, 0, 0, 0);
+        SelectionIndicator.Visible = false;
+        spawn(function()
+            if ({})[for_val_2.UserId] then 
+                Thumbnail_2.Image = nil;
+            end;
+        end);
+        TextButton.MouseEnter:Connect(function(a_24, b_24, c_24)
+            if not for_val_2 then
+            else 
+                TweenService:Create(TextButton, TweenInfo_New(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+                    ["BackgroundTransparency"] = 0.3
+                }):Play();
+            end;
+        end);
+        TextButton.MouseLeave:Connect(function(x, y, a_25, b_25, c_25)
+            if not for_val_2 then
+            else 
+                TweenService:Create(TextButton, TweenInfo_New(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+                    ["BackgroundTransparency"] = 0.4
+                }):Play();
+            end;
+        end);
+        TextButton.MouseButton1Click:Connect(function(a_26, b_26, c_26)
+            BackgroundTransparency_3 = TextButton.BackgroundTransparency;
+            TweenService:Create(TextButton, TweenInfo_New(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+                ["BackgroundTransparency"] = BackgroundTransparency_3 - 0.1
+            }):Play();
+            task.wait(0.1);
+            TweenService:Create(TextButton, TweenInfo_New(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+                ["BackgroundTransparency"] = BackgroundTransparency_3
+            }):Play();
+            PlayerName.Text = for_val_2.DisplayName;
+            Username.Text = "@" .. for_val_2.Name;
+            Thumbnail.Image = Thumbnail_2.Image;
+            for for_key_7, for_val_7 in ipairs(PlayersList:GetChildren()) do
+                if not for_key_7 then
+                else 
+
+                end;
+                if not for_val_7:IsA("TextButton") then
+                else 
+                    SelectionIndicator_2 = for_val_7:FindFirstChild("SelectionIndicator");
+                end;
+                if not SelectionIndicator_2 then
+                else 
+                    SelectionIndicator_2.Visible = (for_val_7.Name == (
+                        "Player_" .. for_val_2.Name
+                    ));
+                end;
+                if (for_val_7.Name == (
+                    "Player_" .. for_val_2.Name
+                )) then
+                else 
+                    TweenService:Create(for_val_7, TweenInfo_New(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+                        ["BackgroundTransparency"] = 0.4
+                    }):Play();
+                end;
+            end;
+            task.wait(0.3);
+        end);
+        TextButton.Parent = PlayersList;
+    end;
+    FlingsWindow.Visible = false;
+    BackgroundTransparency_4 = PlayersButton.BackgroundTransparency;
+    TweenService:Create(PlayersButton, TweenInfo_New(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+        ["BackgroundTransparency"] = BackgroundTransparency_4 - 0.1
+    }):Play();
+    task.wait(0.1);
+    TweenService:Create(PlayersButton, TweenInfo_New(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+        ["BackgroundTransparency"] = BackgroundTransparency_4
+    }):Play();
+end);
+FlingsButton.MouseButton1Click:Connect(function(p1_7, a_7, b_7, c_7)
+    BackgroundTransparency_5 = FlingsButton.BackgroundTransparency;
+    TweenService:Create(FlingsButton, TweenInfo_New(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+        ["BackgroundTransparency"] = BackgroundTransparency_5 - 0.1
+    }):Play();
+    task.wait(0.1);
+    TweenService:Create(FlingsButton, TweenInfo_New(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+        ["BackgroundTransparency"] = BackgroundTransparency_5
+    }):Play();
+end);
+MainFrame.InputBegan:Connect(function(input, p2_8, p3_8, p4_8, a_8, b_8, c_8)
+    if (input.UserInputType == Enum.UserInputType.MouseButton1) then
+    else 
+
+    end;
+end);
+MainFrame.InputChanged:Connect(function(input_1, p2_9, p3_9, p4_9, a_9, b_9, c_9)
+    if (input_1.UserInputType == Enum.UserInputType.MouseMovement) then
+    else 
+
+    end;
+end);
+local UserInputService = game:GetService("UserInputService");
+local InputChanged_2 = UserInputService.InputChanged;
+InputChanged_2:Connect(function(input_2, gameProcessedEvent, p3_10, p4_10, p5_10, a_10, b_10, c_10)
+    Input_2_Is_Nil = (not input_2);
+    if Input_2_Is_Nil then
+    else 
+
+    end;
+    if Input_2_Is_Nil then
+    else 
+
+    end;
+end);
+PlayersWindow.InputBegan:Connect(function(input_3, p2_11, p3_11, p4_11, a_11, b_11, c_11)
+    if (input_3.UserInputType == Enum.UserInputType.MouseButton1) then
+    else 
+    end;
+end);
+PlayersWindow.InputChanged:Connect(function(input_4, p2_12, p3_12, p4_12, a_12, b_12, c_12)
+    if (input_4.UserInputType == Enum.UserInputType.MouseMovement) then
+    else 
+    end;
+end);
+game:GetService("UserInputService");
+InputChanged_2:Connect(function(input_5, gameProcessedEvent_1, p3_13, p4_13, p5_13, a_13, b_13, c_13)
+    Input_5_Is_Nil_2 = (not input_5);
+    if Input_5_Is_Nil_2 then
+    else 
+
+    end;
+    if Input_5_Is_Nil_2 then
+    else 
+    end;
+end);
+FlingsWindow.InputBegan:Connect(function(input_6, p2_14, p3_14, p4_14, a_14, b_14, c_14)
+    if (input_6.UserInputType == Enum.UserInputType.MouseButton1) then
+    else 
+    end;
+end);
+FlingsWindow.InputChanged:Connect(function(input_7, p2_15, p3_15, p4_15, a_15, b_15, c_15)
+    if (input_7.UserInputType == Enum.UserInputType.MouseMovement) then
+    else 
+    end;
+end);
+game:GetService("UserInputService");
+InputChanged_2:Connect(function(input_8, gameProcessedEvent_2, p3_16, p4_16, p5_16, a_16, b_16, c_16)
+    Input_8_Is_Nil_3 = (not input_8);
+    if Input_8_Is_Nil_3 then
+    else 
+
+    end;
+    if Input_8_Is_Nil_3 then
+    else 
+    end;
+end);
+for for_key_0, for_val_0 in ipairs(FlingsList:GetChildren()) do
+    if not for_key_0 then
+    else 
+
+    end;
+    if not for_val_0:IsA("TextButton") then
+    else 
+        for_val_0:Destroy();
+    end;
+end;
+local Fling_SHIP_FLING = Instance.new"TextButton";
+Fling_SHIP_FLING.Name = "Fling_SHIP FLING";
+Fling_SHIP_FLING.BackgroundColor3 = R16_Result_2;
+Fling_SHIP_FLING.BackgroundTransparency = 0.4;
+Fling_SHIP_FLING.BorderSizePixel = 0;
+Fling_SHIP_FLING.Size = UDim2_New(1, 0, 0, 36);
+Fling_SHIP_FLING.Text = "SHIP FLING";
+Fling_SHIP_FLING.TextColor3 = R16_Result_5;
+Fling_SHIP_FLING.TextSize = 13;
+Fling_SHIP_FLING.Font = Enum.Font.GothamBold;
+Fling_SHIP_FLING.AutoButtonColor = false;
+local UICorner_14 = Instance.new"UICorner";
+UICorner_14.CornerRadius = UDim_New(0, 3);
+UICorner_14.Parent = Fling_SHIP_FLING;
+local UIStroke_14 = Instance.new"UIStroke";
+UIStroke_14.Parent = Fling_SHIP_FLING;
+UIStroke_14.Color = R16_Result_4;
+UIStroke_14.Thickness = 1;
+Fling_SHIP_FLING.MouseButton1Click:Connect(function(a_17, b_17, c_17)
+
+end);
+Fling_SHIP_FLING.Parent = FlingsList;
+local Fling_BALL_FLING = Instance.new"TextButton";
+Fling_BALL_FLING.Name = "Fling_BALL FLING";
+Fling_BALL_FLING.BackgroundColor3 = R16_Result_2;
+Fling_BALL_FLING.BackgroundTransparency = 0.4;
+Fling_BALL_FLING.BorderSizePixel = 0;
+Fling_BALL_FLING.Size = UDim2_New(1, 0, 0, 36);
+Fling_BALL_FLING.Text = "BALL FLING";
+Fling_BALL_FLING.TextColor3 = R16_Result_5;
+Fling_BALL_FLING.TextSize = 13;
+Fling_BALL_FLING.Font = Enum.Font.GothamBold;
+Fling_BALL_FLING.AutoButtonColor = false;
+local UICorner_15 = Instance.new"UICorner";
+UICorner_15.CornerRadius = UDim_New(0, 3);
+UICorner_15.Parent = Fling_BALL_FLING;
+local UIStroke_15 = Instance.new"UIStroke";
+UIStroke_15.Parent = Fling_BALL_FLING;
+UIStroke_15.Color = R16_Result_4;
+UIStroke_15.Thickness = 1;
+Fling_BALL_FLING.MouseButton1Click:Connect(function(a_18, b_18, c_18) end);
+Fling_BALL_FLING.Parent = FlingsList;
+local Fling_BALL_FLING_V2 = Instance.new"TextButton";
+Fling_BALL_FLING_V2.Name = "Fling_BALL FLING V2";
+Fling_BALL_FLING_V2.BackgroundColor3 = R16_Result_2;
+Fling_BALL_FLING_V2.BackgroundTransparency = 0.4;
+Fling_BALL_FLING_V2.BorderSizePixel = 0;
+Fling_BALL_FLING_V2.Size = UDim2_New(1, 0, 0, 36);
+Fling_BALL_FLING_V2.Text = "BALL FLING V2";
+Fling_BALL_FLING_V2.TextColor3 = R16_Result_5;
+Fling_BALL_FLING_V2.TextSize = 13;
+Fling_BALL_FLING_V2.Font = Enum.Font.GothamBold;
+Fling_BALL_FLING_V2.AutoButtonColor = false;
+local UICorner_16 = Instance.new"UICorner";
+UICorner_16.CornerRadius = UDim_New(0, 3);
+UICorner_16.Parent = Fling_BALL_FLING_V2;
+local UIStroke_16 = Instance.new"UIStroke";
+UIStroke_16.Parent = Fling_BALL_FLING_V2;
+UIStroke_16.Color = R16_Result_4;
+UIStroke_16.Thickness = 1;
+Fling_BALL_FLING_V2.MouseButton1Click:Connect(function(a_18, b_18, c_18) end);
+Fling_BALL_FLING_V2.Parent = FlingsList;
+local Fling_BUS_FLING = Instance.new"TextButton";
+Fling_BUS_FLING.Name = "Fling_BUS FLING";
+Fling_BUS_FLING.BackgroundColor3 = R16_Result_2;
+Fling_BUS_FLING.BackgroundTransparency = 0.4;
+Fling_BUS_FLING.BorderSizePixel = 0;
+Fling_BUS_FLING.Size = UDim2_New(1, 0, 0, 36);
+Fling_BUS_FLING.Text = "BUS FLING";
+Fling_BUS_FLING.TextColor3 = R16_Result_5;
+Fling_BUS_FLING.TextSize = 13;
+Fling_BUS_FLING.Font = Enum.Font.GothamBold;
+Fling_BUS_FLING.AutoButtonColor = false;
+local UICorner_17 = Instance.new"UICorner";
+UICorner_17.CornerRadius = UDim_New(0, 3);
+UICorner_17.Parent = Fling_BUS_FLING;
+local UIStroke_17 = Instance.new"UIStroke";
+UIStroke_17.Parent = Fling_BUS_FLING;
+UIStroke_17.Color = R16_Result_4;
+UIStroke_17.Thickness = 1;
+Fling_BUS_FLING.MouseButton1Click:Connect(function(a_18, b_18, c_18) end);
+Fling_BUS_FLING.Parent = FlingsList;
+local Fling_SOFA_FLING = Instance.new"TextButton";
+Fling_SOFA_FLING.Name = "Fling_SOFA FLING";
+Fling_SOFA_FLING.BackgroundColor3 = R16_Result_2;
+Fling_SOFA_FLING.BackgroundTransparency = 0.4;
+Fling_SOFA_FLING.BorderSizePixel = 0;
+Fling_SOFA_FLING.Size = UDim2_New(1, 0, 0, 36);
+Fling_SOFA_FLING.Text = "SOFA FLING";
+Fling_SOFA_FLING.TextColor3 = R16_Result_5;
+Fling_SOFA_FLING.TextSize = 13;
+Fling_SOFA_FLING.Font = Enum.Font.GothamBold;
+Fling_SOFA_FLING.AutoButtonColor = false;
+local UICorner_18 = Instance.new"UICorner";
+UICorner_18.CornerRadius = UDim_New(0, 3);
+UICorner_18.Parent = Fling_SOFA_FLING;
+local UIStroke_18 = Instance.new"UIStroke";
+UIStroke_18.Parent = Fling_SOFA_FLING;
+UIStroke_18.Color = R16_Result_4;
+UIStroke_18.Thickness = 1;
+Fling_SOFA_FLING.MouseButton1Click:Connect(function(a_18, b_18, c_18) end);
+Fling_SOFA_FLING.Parent = FlingsList;
+FlingsList.CanvasSize = UDim2_New(
+    0,
+    0,
+    0,
+    #FlingsList:GetChildren() * 40
+);
+Players.PlayerAdded:Connect(function(player, p2_18, a_18, b_18, c_18)
+    if not Not_Visible_2 then
+    else 
+        task.wait(0.3);
+    end;
+    for for_key_3, for_val_3 in ipairs(PlayersList:GetChildren()) do
+        if not for_key_3 then
+        else 
+
+        end;
+        if for_val_3:IsA("TextButton") then 
+            for_val_3:Destroy();
+        end;
+    end;
+    for for_key_4, for_val_4 in ipairs(Players:GetPlayers()) do
+        if for_key_4 then 
+
+        end;
+        if (for_val_4 ~= LocalPlayer) then 
+            TextButton_2 = Instance.new"TextButton";
+        end;
+        TextButton_2.Name = "Player_" .. for_val_4.Name;
+        TextButton_2.BackgroundColor3 = R16_Result_2;
+        TextButton_2.BackgroundTransparency = 0.4;
+        TextButton_2.BorderSizePixel = 0;
+        TextButton_2.Size = UDim2_New(1, 0, 0, 44);
+        TextButton_2.Text = "";
+        TextButton_2.AutoButtonColor = false;
+        UICorner_19 = Instance.new"UICorner";
+        UICorner_19.CornerRadius = UDim_New(0, 3);
+        UICorner_19.Parent = TextButton_2;
+        UIStroke_19 = Instance.new"UIStroke";
+        UIStroke_19.Parent = TextButton_2;
+        UIStroke_19.Color = R16_Result_4;
+        UIStroke_19.Thickness = 1;
+        Thumbnail_3 = Instance.new"ImageLabel";
+        Thumbnail_3.Name = "Thumbnail";
+        Thumbnail_3.Parent = TextButton_2;
+        Thumbnail_3.BackgroundColor3 = R16_Result_6;
+        Thumbnail_3.Size = UDim2_New(0, 36, 0, 36);
+        Thumbnail_3.Position = UDim2_New(0, 8, 0.5, -1);
+        Thumbnail_3.AnchorPoint = Vector2_New(0, 0.5);
+        Thumbnail_3.Image = "rbxassetid://0";
+        UICorner_20 = Instance.new"UICorner";
+        UICorner_20.CornerRadius = UDim_New(1, 0);
+        UICorner_20.Parent = Thumbnail_3;
+        UIStroke_20 = Instance.new"UIStroke";
+        UIStroke_20.Parent = Thumbnail_3;
+        UIStroke_20.Color = R16_Result_4;
+        UIStroke_20.Thickness = 1;
+        InfoContainer_2 = Instance.new"Frame";
+        InfoContainer_2.Name = "InfoContainer";
+        InfoContainer_2.Parent = TextButton_2;
+        InfoContainer_2.BackgroundTransparency = 1;
+        InfoContainer_2.Size = UDim2_New(0, 170, 0, 36);
+        InfoContainer_2.Position = UDim2_New(0, 50, 0.5, -2);
+        InfoContainer_2.AnchorPoint = Vector2_New(0, 0.5);
+        UIListLayout_5 = Instance.new"UIListLayout";
+        UIListLayout_5.Parent = InfoContainer_2;
+        UIListLayout_5.HorizontalAlignment = Enum.HorizontalAlignment.Left;
+        UIListLayout_5.VerticalAlignment = Enum.VerticalAlignment.Center;
+        UIListLayout_5.SortOrder = Enum.SortOrder.LayoutOrder;
+        UIListLayout_5.Padding = UDim_New(0, 2);
+        DisplayName_2 = Instance.new"TextLabel";
+        DisplayName_2.Name = "DisplayName";
+        DisplayName_2.Parent = InfoContainer_2;
+        DisplayName_2.BackgroundTransparency = 1;
+        DisplayName_2.Size = UDim2_New(1, 0, 0, 0);
+        DisplayName_2.AutomaticSize = Enum.AutomaticSize.Y;
+        DisplayName_2.Text = for_val_4.DisplayName;
+        DisplayName_2.TextColor3 = R16_Result_5;
+        DisplayName_2.TextSize = 12;
+        DisplayName_2.Font = Enum.Font.GothamBold;
+        DisplayName_2.TextXAlignment = Enum.TextXAlignment.Left;
+        DisplayName_2.LayoutOrder = 1;
+        Username_3 = Instance.new"TextLabel";
+        Username_3.Name = "Username";
+        Username_3.Parent = InfoContainer_2;
+        Username_3.BackgroundTransparency = 1;
+        Username_3.Size = UDim2_New(1, 0, 0, 0);
+        Username_3.AutomaticSize = Enum.AutomaticSize.Y;
+        Username_3.Text = "@" .. for_val_4.Name;
+        Username_3.TextColor3 = FromRGB(180, 180, 180);
+        Username_3.TextSize = 10;
+        Username_3.Font = Enum.Font.GothamMedium;
+        Username_3.TextXAlignment = Enum.TextXAlignment.Left;
+        Username_3.LayoutOrder = 2;
+        SelectionIndicator_3 = Instance.new"Frame";
+        SelectionIndicator_3.Name = "SelectionIndicator";
+        SelectionIndicator_3.Parent = TextButton_2;
+        SelectionIndicator_3.BackgroundColor3 = R16_Result_3;
+        SelectionIndicator_3.BackgroundTransparency = 0.8;
+        SelectionIndicator_3.BorderSizePixel = 0;
+        SelectionIndicator_3.Size = UDim2_New(0, 3, 1, 0);
+        SelectionIndicator_3.Position = UDim2_New(0, 0, 0, 0);
+        SelectionIndicator_3.Visible = false;
+        spawn(function()
+            success_1, Pcall_Result = pcall(function(p1_19, p2_19, a_19, b_19, c_19)
+                return Players:GetUserThumbnailAsync(for_val_4.UserId, Enum.ThumbnailType.HeadShot, Enum.ThumbnailSize.Size420x420);
+            end);
+            if not success_1 then
+            else 
+                if Pcall_Result then 
+                    Thumbnail_3.Image = Pcall_Result;
+                end;
+            end;
+        end);
+        TextButton_2.MouseEnter:Connect(function(a_27, b_27, c_27)
+            if for_val_2 == for_val_4 then
+            else 
+                TweenService:Create(TextButton_2, TweenInfo_New(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+                    ["BackgroundTransparency"] = 0.3
+                }):Play();
+            end;
+        end);
+        TextButton_2.MouseLeave:Connect(function(x_1, y_1, a_28, b_28, c_28)
+            if for_val_2 == for_val_4 then
+            else 
+                TweenService:Create(TextButton_2, TweenInfo_New(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+                    ["BackgroundTransparency"] = 0.4
+                }):Play();
+            end;
+        end);
+        TextButton_2.MouseButton1Click:Connect(function(a_29, b_29, c_29)
+            BackgroundTransparency_6 = TextButton_2.BackgroundTransparency;
+            TweenService:Create(TextButton_2, TweenInfo_New(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+                ["BackgroundTransparency"] = BackgroundTransparency_6 - 0.1
+            }):Play();
+            task.wait(0.1);
+            TweenService:Create(TextButton_2, TweenInfo_New(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+                ["BackgroundTransparency"] = BackgroundTransparency_6
+            }):Play();
+            PlayerName.Text = for_val_4.DisplayName;
+            Username.Text = "@" .. for_val_4.Name;
+            Thumbnail.Image = Thumbnail_3.Image;
+            for for_key_8, for_val_8 in ipairs(PlayersList:GetChildren()) do
+                if not for_key_8 then
+                else 
+
+                end;
+                if not for_val_8:IsA("TextButton") then
+                else 
+                    SelectionIndicator_4 = for_val_8:FindFirstChild("SelectionIndicator");
+                end;
+                if not SelectionIndicator_4 then
+                else 
+                    SelectionIndicator_4.Visible = (for_val_8.Name == (
+                        "Player_" .. for_val_4.Name
+                    ));
+                end;
+                if (for_val_8.Name == (
+                    "Player_" .. for_val_4.Name
+                )) then
+                else 
+                    TweenService:Create(for_val_8, TweenInfo_New(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+                        ["BackgroundTransparency"] = 0.4
+                    }):Play();
+                end;
+            end;
+            task.wait(0.3);
+        end);
+        TextButton_2.Parent = PlayersList;
+    end;
+end);
+Players.PlayerRemoving:Connect(function(player_1, reason, a_21, b_21, c_21)
+    if Not_Visible_2 then 
+
+    end;
+    for for_key_5, for_val_5 in ipairs(PlayersList:GetChildren()) do
+        if not for_key_5 then
+        else 
+
+        end;
+        if for_val_5:IsA("TextButton") then 
+            for_val_5:Destroy();
+        end;
+    end;
+    for for_key_6, for_val_6 in ipairs(Players:GetPlayers()) do
+        if for_key_6 then 
+
+        end;
+        if (for_val_6 ~= LocalPlayer) then 
+            TextButton_3 = Instance.new"TextButton";
+        end;
+        TextButton_3.Name = "Player_" .. for_val_6.Name;
+        TextButton_3.BackgroundColor3 = R16_Result_2;
+        TextButton_3.BackgroundTransparency = 0.4;
+        TextButton_3.BorderSizePixel = 0;
+        TextButton_3.Size = UDim2_New(1, 0, 0, 44);
+        TextButton_3.Text = "";
+        TextButton_3.AutoButtonColor = false;
+        UICorner_21 = Instance.new"UICorner";
+        UICorner_21.CornerRadius = UDim_New(0, 3);
+        UICorner_21.Parent = TextButton_3;
+        UIStroke_21 = Instance.new"UIStroke";
+        UIStroke_21.Parent = TextButton_3;
+        UIStroke_21.Color = R16_Result_4;
+        UIStroke_21.Thickness = 1;
+        Thumbnail_4 = Instance.new"ImageLabel";
+        Thumbnail_4.Name = "Thumbnail";
+        Thumbnail_4.Parent = TextButton_3;
+        Thumbnail_4.BackgroundColor3 = R16_Result_6;
+        Thumbnail_4.Size = UDim2_New(0, 36, 0, 36);
+        Thumbnail_4.Position = UDim2_New(0, 8, 0.5, -1);
+        Thumbnail_4.AnchorPoint = Vector2_New(0, 0.5);
+        Thumbnail_4.Image = "rbxassetid://0";
+        UICorner_22 = Instance.new"UICorner";
+        UICorner_22.CornerRadius = UDim_New(1, 0);
+        UICorner_22.Parent = Thumbnail_4;
+        UIStroke_22 = Instance.new"UIStroke";
+        UIStroke_22.Parent = Thumbnail_4;
+        UIStroke_22.Color = R16_Result_4;
+        UIStroke_22.Thickness = 1;
+        InfoContainer_3 = Instance.new"Frame";
+        InfoContainer_3.Name = "InfoContainer";
+        InfoContainer_3.Parent = TextButton_3;
+        InfoContainer_3.BackgroundTransparency = 1;
+        InfoContainer_3.Size = UDim2_New(0, 170, 0, 36);
+        InfoContainer_3.Position = UDim2_New(0, 50, 0.5, -2);
+        InfoContainer_3.AnchorPoint = Vector2_New(0, 0.5);
+        UIListLayout_6 = Instance.new"UIListLayout";
+        UIListLayout_6.Parent = InfoContainer_3;
+        UIListLayout_6.HorizontalAlignment = Enum.HorizontalAlignment.Left;
+        UIListLayout_6.VerticalAlignment = Enum.VerticalAlignment.Center;
+        UIListLayout_6.SortOrder = Enum.SortOrder.LayoutOrder;
+        UIListLayout_6.Padding = UDim_New(0, 2);
+        DisplayName_3 = Instance.new"TextLabel";
+        DisplayName_3.Name = "DisplayName";
+        DisplayName_3.Parent = InfoContainer_3;
+        DisplayName_3.BackgroundTransparency = 1;
+        DisplayName_3.Size = UDim2_New(1, 0, 0, 0);
+        DisplayName_3.AutomaticSize = Enum.AutomaticSize.Y;
+        DisplayName_3.Text = for_val_6.DisplayName;
+        DisplayName_3.TextColor3 = R16_Result_5;
+        DisplayName_3.TextSize = 12;
+        DisplayName_3.Font = Enum.Font.GothamBold;
+        DisplayName_3.TextXAlignment = Enum.TextXAlignment.Left;
+        DisplayName_3.LayoutOrder = 1;
+        Username_4 = Instance.new"TextLabel";
+        Username_4.Name = "Username";
+        Username_4.Parent = InfoContainer_3;
+        Username_4.BackgroundTransparency = 1;
+        Username_4.Size = UDim2_New(1, 0, 0, 0);
+        Username_4.AutomaticSize = Enum.AutomaticSize.Y;
+        Username_4.Text = "@" .. for_val_6.Name;
+        Username_4.TextColor3 = FromRGB(180, 180, 180);
+        Username_4.TextSize = 10;
+        Username_4.Font = Enum.Font.GothamMedium;
+        Username_4.TextXAlignment = Enum.TextXAlignment.Left;
+        Username_4.LayoutOrder = 2;
+        SelectionIndicator_5 = Instance.new"Frame";
+        SelectionIndicator_5.Name = "SelectionIndicator";
+        SelectionIndicator_5.Parent = TextButton_3;
+        SelectionIndicator_5.BackgroundColor3 = R16_Result_3;
+        SelectionIndicator_5.BackgroundTransparency = 0.8;
+        SelectionIndicator_5.BorderSizePixel = 0;
+        SelectionIndicator_5.Size = UDim2_New(0, 3, 1, 0);
+        SelectionIndicator_5.Position = UDim2_New(0, 0, 0, 0);
+        SelectionIndicator_5.Visible = false;
+        spawn(function()
+            success_2, Pcall_Result_2 = pcall(function(p1_22, p2_22, a_22, b_22, c_22)
+                return Players:GetUserThumbnailAsync(for_val_6.UserId, Enum.ThumbnailType.HeadShot, Enum.ThumbnailSize.Size420x420);
+            end);
+            if not success_2 then
+            else 
+                if Pcall_Result_2 then 
+                    Thumbnail_4.Image = Pcall_Result_2;
+                end;
+            end;
+        end);
+        TextButton_3.MouseEnter:Connect(function(a_30, b_30, c_30)
+            if for_val_4 == for_val_6 then
+            else 
+                TweenService:Create(TextButton_3, TweenInfo_New(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+                    ["BackgroundTransparency"] = 0.3
+                }):Play();
+            end;
+        end);
+        TextButton_3.MouseLeave:Connect(function(x_2, y_2, a_31, b_31, c_31)
+            if for_val_4 == for_val_6 then
+            else 
+                TweenService:Create(TextButton_3, TweenInfo_New(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+                    ["BackgroundTransparency"] = 0.4
+                }):Play();
+            end;
+        end);
+        TextButton_3.MouseButton1Click:Connect(function(a_32, b_32, c_32)
+            BackgroundTransparency_7 = TextButton_3.BackgroundTransparency;
+            TweenService:Create(TextButton_3, TweenInfo_New(0.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+                ["BackgroundTransparency"] = BackgroundTransparency_7 - 0.1
+            }):Play();
+            task.wait(0.1);
+            TweenService:Create(TextButton_3, TweenInfo_New(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+                ["BackgroundTransparency"] = BackgroundTransparency_7
+            }):Play();
+            PlayerName.Text = for_val_6.DisplayName;
+            Username.Text = "@" .. for_val_6.Name;
+            Thumbnail.Image = Thumbnail_4.Image;
+            for for_key_9, for_val_9 in ipairs(PlayersList:GetChildren()) do
+                if not for_key_9 then
+                else 
+
+                end;
+                if not for_val_9:IsA("TextButton") then
+                else 
+                    SelectionIndicator_6 = for_val_9:FindFirstChild("SelectionIndicator");
+                end;
+                if not SelectionIndicator_6 then
+                else 
+                    SelectionIndicator_6.Visible = (for_val_9.Name == (
+                        "Player_" .. for_val_6.Name
+                    ));
+                end;
+                if (for_val_9.Name == (
+                    "Player_" .. for_val_6.Name
+                )) then
+                else 
+                    TweenService:Create(for_val_9, TweenInfo_New(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+                        ["BackgroundTransparency"] = 0.4
+                    }):Play();
+                end;
+            end;
+            task.wait(0.3);
+        end);
+        TextButton_3.Parent = PlayersList;
+    end;
+end);
+print"Compact Flinger GUI loaded successfully!";
